@@ -1,0 +1,75 @@
+name = "EndpointThreshold"
+version = "1.0.0"
+defaultTargets = ["Solution","Audit"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Lower"
+roots = ["Lower"]
+
+[[lean_lib]]
+name = "Upper"
+roots = ["Upper"]
+
+[[lean_lib]]
+name = "CircleLower"
+roots = ["CircleLower"]
+
+[[lean_lib]]
+name = "UniformBridge"
+roots = ["UniformBridge"]
+
+[[lean_lib]]
+name = "Assembly"
+roots = ["Assembly"]
+
+[[lean_lib]]
+name = "Intensity"
+roots = ["Intensity"]
+
+[[lean_lib]]
+name = "StageRange0"
+roots = ["StageRange0"]
+
+[[lean_lib]]
+name = "StageRange2"
+roots = ["StageRange2"]
+
+[[lean_lib]]
+name = "TrigCore"
+roots = ["TrigCore"]
+
+[[lean_lib]]
+name = "AnalyticUpper"
+roots = ["AnalyticUpper"]
+
+[[lean_lib]]
+name = "H1QuotUpper"
+roots = ["H1QuotUpper"]
+
+[[lean_lib]]
+name = "TrigBounds"
+roots = ["TrigBounds"]
+
+[[lean_lib]]
+name = "Orbit"
+roots = ["Orbit"]
+
+[[lean_lib]]
+name = "EndpointTheorem"
+roots = ["EndpointTheorem"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Audit"
+roots = ["Audit"]

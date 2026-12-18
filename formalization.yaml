@@ -1,0 +1,49 @@
+version: "v0.4"
+project:
+  name: "Exact four-phase noise threshold for two-character responses"
+  description: "For noise in [0,1], normalized four-phase intensity is in the uniform closure of convex mixtures of continuous bounded responses to two integer characters exactly when the noise is at least 1/7."
+  authors: ["John Tripodo"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["John Tripodo"]
+classification:
+  arxiv: ["math.FA", "quant-ph"]
+  msc2020: ["42A10", "42B05"]
+sources:
+  - title: "A sharp noise threshold for mixtures of two-character responses on four phases"
+    authors: ["John Tripodo"]
+    type: "original-proof"
+    relationship: "other"
+    note: "Theorem statement and proof are developed with the accompanying manuscript; no external DOI is asserted."
+status:
+  scope: "The exact 1/7 threshold on the circle quotient for noise in [0,1]. Higher-dimensional manuscript arguments are outside the audited headline."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: []
+      framework: "ChatGPT"
+      tool_setup: "Agent-assisted Lean proof development and independent checks; pinned Lean 4.35.0 and Mathlib."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud"
+      prompting_notes: "Separate verification lanes checked the circle lower bound, range certificates, model definitions and permutation identities."
+  spend_usd: "not tracked"
+  notes: "The formalization and manuscript used AI assistance; Lean kernel results and external registry status are separate."
+fidelity:
+  divergences: "The main declaration uses the phase-zero coordinates of the common-phase quotient. It does not claim the higher-dimensional results."
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Independent agent checks and pinned Lean replay; no external peer review or registry acceptance claimed."
+alignment:
+  namespace: "EndpointTheorem"
+  statements:
+    - source: "Exact four-phase threshold theorem"
+      lean: "EndpointTheorem.exact_threshold"
+      module: "EndpointTheorem"
+      status: "proved"
+      note: "Both directions for the uniform closure with noise in [0,1]; no oracle or numerical tolerance."
+acknowledgements: "Lean 4 and Mathlib."

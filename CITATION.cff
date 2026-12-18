@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or formalization, please cite it as follows."
+title: "A sharp noise threshold for mixtures of two-character responses on four phases"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Tripodo
+    given-names: John
